@@ -3,5 +3,5 @@
 
 # Compiled simulation executables
 *_sim
-
+*.dot
 desktop.ini
